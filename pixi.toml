@@ -1,0 +1,11 @@
+[workspace]
+authors = ["Mark Hills <hillsma@appstate.edu>"]
+channels = ['https://conda.modular.com/max-nightly', 'conda-forge']
+name = "advent-of-code"
+platforms = ['osx-arm64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+mojo = ">=1.3.0.dev2026120405,<2"
